@@ -1,0 +1,140 @@
+:root {
+    /* DARK MODE (Default) */
+    --bg-body: #0f172a;
+    --bg-card: #1e293b;
+    --text-main: #f8fafc;
+    --text-dim: #94a3b8;
+    --accent: #38bdf8;
+    --border: #334155;
+}
+
+.light-mode {
+    /* LIGHT MODE Overrides */
+    --bg-body: #f1f5f9;
+    --bg-card: #ffffff;
+    --text-main: #1e293b;
+    --text-dim: #64748b;
+    --accent: #0284c7;
+    --border: #e2e8f0;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    transition: 0.3s;
+}
+
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+/* Header & Toggle */
+header {
+    background: var(--bg-card);
+    padding: 1.5rem 0;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 30px;
+}
+
+.header-flex { display: flex; justify-content: space-between; align-items: center; }
+
+.theme-btn {
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: 1px solid var(--accent);
+    background: transparent;
+    color: var(--accent);
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Grid and Cards */
+.resource-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--bg-card);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover { transform: translateY(-5px); border-color: var(--accent); }
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: var(--accent);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.doc-type {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: white;
+}
+.pdf { background: #ef4444; }
+.web { background: #10b981; }
+
+/* manage services css*/
+
+/* Styling for the Intro Section Block */
+.section-block {
+    margin: 40px 0;
+    padding: 40px;
+    background: var(--bg-card); /* Uses the variable from your root */
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    
+    /* This creates the glowing accent line on the left */
+    border-left: 6px solid var(--accent); 
+    
+    /* Soft shadow to give it depth */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    
+    /* Ensures text doesn't hit the edges on mobile */
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+/* Subtle hover effect to make it interactive */
+.section-block:hover {
+    transform: translateX(5px);
+}
+
+/* Styling the Heading (H2) inside the intro */
+.section-block h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: var(--accent);
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+}
+
+/* Styling the Paragraph (P) inside the intro */
+.section-block p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--text-main);
+    max-width: 800px; /* Limits width for better readability */
+}
+
+/* Adds a small decorative element before the text if you want it */
+.section-block h2::before {
+    content: "💡";
+    margin-right: 12px;
+    font-size: 1.5rem;
+}
